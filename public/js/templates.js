@@ -99,36 +99,36 @@ export const TEMPLATES = [
     palette: { bg: '#FFFFFF', ink: '#1B2440', accent: '#B23A3A' },
     title: 'Photobooth',
   },
-  // --- Bingkai Skamamu (gambar di public/frames/, kotak foto `rects`; `strip: true` = strip dicetak 2x berdampingan) ---
-  { id: 'sk-spiderman', name: 'Spider-Man', desc: 'Merah ala Marvel, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  // --- Bingkai Skamamu (gambar di public/frames/, kotak foto `rects`; `strip: true` = hasil 1 strip 600x1800 (2x6 inci)) ---
+  { id: 'sk-spiderman', name: 'Spider-Man', desc: 'Merah ala Marvel, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-spiderman.webp', rects: [{x:55,y:228,w:489,h:279}, {x:52,y:654,w:492,h:279}, {x:52,y:1076,w:492,h:285}] },
-  { id: 'sk-denim-pink', name: 'Denim Pink', desc: 'Bingkai denim & garis pink, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-denim-pink', name: 'Denim Pink', desc: 'Bingkai denim & garis pink, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-denim-pink.webp', rects: [{x:159,y:214,w:293,h:388}, {x:159,y:772,w:293,h:388}, {x:159,y:1325,w:293,h:386}] },
-  { id: 'sk-renda-denim', name: 'Renda Denim', desc: 'Renda putih di atas denim, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-renda-denim', name: 'Renda Denim', desc: 'Renda putih di atas denim, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-renda-denim.webp', rects: [{x:124,y:180,w:351,h:351}, {x:125,y:729,w:350,h:352}, {x:124,y:1279,w:351,h:353}] },
-  { id: 'sk-favorite', name: 'My Favorite Memory', desc: 'Biru ceria dengan stiker, 2 strip kembar', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
+  { id: 'sk-favorite', name: 'My Favorite Memory', desc: 'Biru ceria dengan stiker, 1 strip', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-favorite.webp', rects: [{x:56,y:87,w:457,h:352}, {x:113,y:522,w:430,h:328}, {x:46,y:928,w:459,h:360}, {x:101,y:1377,w:426,h:328}] },
-  { id: 'sk-capture', name: 'Capture Your Moment', desc: 'Gaya koran putih minimalis, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-capture', name: 'Capture Your Moment', desc: 'Gaya koran putih minimalis, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-capture.webp', rects: [{x:59,y:335,w:483,h:312}, {x:59,y:687,w:483,h:312}, {x:59,y:1163,w:483,h:312}] },
   { id: 'sk-bioskop', name: 'Panggung Bioskop', desc: 'Tirai merah & lampu marquee', layout: 'overlay', slots: 6, defaultFilter: 'normal',
     overlay: '/frames/sk-bioskop.webp', rects: [{x:134,y:454,w:387,h:296}, {x:679,y:454,w:387,h:296}, {x:134,y:856,w:387,h:296}, {x:679,y:856,w:387,h:296}, {x:134,y:1258,w:387,h:296}, {x:679,y:1258,w:387,h:296}] },
-  { id: 'sk-scrapbook', name: 'Forever Better Together', desc: 'Polaroid ala scrapbook, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-scrapbook', name: 'Forever Better Together', desc: 'Polaroid ala scrapbook, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-scrapbook.webp', rects: [{x:95,y:123,w:403,h:411}, {x:97,y:666,w:400,h:410}, {x:95,y:1220,w:403,h:412}] },
   { id: 'sk-classmeet-merah', name: 'Classmeet Merah', desc: '2 strip, tiap strip 3 foto', layout: 'overlay', slots: 3, defaultFilter: 'normal',
     overlay: '/frames/sk-classmeet-merah.webp', rects: [{x:126,y:170,w:435,h:307,p:0}, {x:126,y:493,w:435,h:306,p:1}, {x:126,y:813,w:435,h:307,p:2}, {x:643,y:170,w:435,h:307,p:0}, {x:642,y:493,w:436,h:306,p:1}, {x:643,y:813,w:435,h:307,p:2}] },
   { id: 'sk-tiket', name: 'Tiket Rayakan', desc: '2 tiket, tiap tiket 4 foto', layout: 'overlay', slots: 4, defaultFilter: 'normal',
     overlay: '/frames/sk-tiket.webp', rects: [{x:50,y:155,w:498,h:335,p:0}, {x:50,y:496,w:498,h:335,p:1}, {x:52,y:839,w:498,h:335,p:2}, {x:52,y:1180,w:498,h:335,p:3}, {x:656,y:155,w:498,h:335,p:0}, {x:656,y:496,w:498,h:335,p:1}, {x:654,y:839,w:501,h:335,p:2}, {x:656,y:1182,w:498,h:335,p:3}] },
-  { id: 'sk-film-putih', name: 'Film Putih', desc: 'Strip film putih bergaris, 2 strip kembar', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
+  { id: 'sk-film-putih', name: 'Film Putih', desc: 'Strip film putih bergaris, 1 strip', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-film-putih.webp', rects: [{x:108,y:163,w:394,h:321}, {x:108,y:495,w:394,h:321}, {x:108,y:830,w:394,h:321}, {x:108,y:1164,w:394,h:321}] },
-  { id: 'sk-studio', name: 'Skamamu Studio', desc: 'Film navy di kotak kuning, 2 strip kembar', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
+  { id: 'sk-studio', name: 'Skamamu Studio', desc: 'Film navy di kotak kuning, 1 strip', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-studio.webp', rects: [{x:134,y:206,w:329,h:326}, {x:137,y:601,w:325,h:324}, {x:135,y:994,w:328,h:324}, {x:137,y:1386,w:330,h:325}] },
-  { id: 'sk-maroon', name: 'Maroon Minimalis', desc: 'Strip maroon klasik, 2 strip kembar', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
+  { id: 'sk-maroon', name: 'Maroon Minimalis', desc: 'Strip maroon klasik, 1 strip', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-maroon.webp', rects: [{x:56,y:132,w:487,h:357}, {x:55,y:516,w:489,h:334}, {x:56,y:880,w:487,h:334}, {x:55,y:1242,w:489,h:335}] },
-  { id: 'sk-gingham', name: 'Gingham Pink', desc: 'Kotak-kotak pink & biru, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-gingham', name: 'Gingham Pink', desc: 'Kotak-kotak pink & biru, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-gingham.webp', rects: [{x:64,y:179,w:472,h:377}, {x:68,y:634,w:477,h:382}, {x:66,y:1097,w:474,h:377}] },
-  { id: 'sk-journal', name: 'Skamamu Journal', desc: 'Hollywood merah berbintang, 2 strip kembar', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
+  { id: 'sk-journal', name: 'Skamamu Journal', desc: 'Hollywood merah berbintang, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-journal.webp', rects: [{x:116,y:286,w:343,h:341}, {x:116,y:664,w:343,h:332}, {x:116,y:1019,w:343,h:343}] },
-  { id: 'sk-y2k', name: 'Classmeet Y2K', desc: 'Hitam dengan hati mengkilap, 2 strip kembar', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
+  { id: 'sk-y2k', name: 'Classmeet Y2K', desc: 'Hitam dengan hati mengkilap, 1 strip', layout: 'overlay', slots: 4, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-y2k.webp', rects: [{x:88,y:142,w:424,h:276}, {x:62,y:468,w:471,h:330}, {x:88,y:845,w:426,h:274}, {x:68,y:1178,w:458,h:324}] },
   // Contoh template bingkai PNG sendiri (aktifkan dengan menghapus komentar):
   // { id: 'bingkai-saya', name: 'Bingkai Saya', desc: 'Bingkai PNG kustom', layout: 'overlay',
@@ -491,15 +491,14 @@ function renderStrip(ctx, t, photos, opt) {
 // ---------------------------------------------------------------------
 const overlayCache = {};
 function renderOverlay(ctx, t, photos) {
-  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, PRINT_W, PRINT_H);
+  const W = tplWidth(t);
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, PRINT_H);
+  t.rects.forEach((r, i) => photoBox(ctx, photos[r.p ?? i], r.x, r.y, r.w, r.h, 0));
   const img = overlayCache[t.overlay];
-  // strip: bingkai selebar setengah kertas, dicetak dua kali berdampingan (siap digunting)
-  const fw = t.strip ? PRINT_W / 2 : PRINT_W;
-  for (const ox of t.strip ? [0, fw] : [0]) {
-    t.rects.forEach((r, i) => photoBox(ctx, photos[r.p ?? i], ox + r.x, r.y, r.w, r.h, 0));
-    if (img && img.complete && img.naturalWidth) ctx.drawImage(img, ox, 0, fw, PRINT_H);
-  }
+  if (img && img.complete && img.naturalWidth) ctx.drawImage(img, 0, 0, W, PRINT_H);
 }
+/** Lebar kanvas template: strip = 600 (2x6 inci), lainnya 1200 (4x6 inci). */
+export const tplWidth = (t) => (t.strip ? PRINT_W / 2 : PRINT_W);
 export function preloadOverlays() {
   return Promise.all(TEMPLATES.filter(t => t.layout === 'overlay').map(t => new Promise(res => {
     const img = new Image(); img.onload = img.onerror = res; img.src = t.overlay; overlayCache[t.overlay] = img;
@@ -510,11 +509,12 @@ const RENDERERS = { newspaper: renderNewspaper, arch: renderArch, hero: renderHe
 
 /** Gambar template ke canvas. photos = array canvas/gambar sudah difilter. */
 export function renderTemplate(canvas, tpl, photos, opt, scale = 1) {
-  const w = Math.round(PRINT_W * scale / 2) * 2, h = Math.round(PRINT_H * scale / 2) * 2; // genap (syarat encoder video)
+  const BW = tplWidth(tpl);
+  const w = Math.round(BW * scale / 2) * 2, h = Math.round(PRINT_H * scale / 2) * 2; // genap (syarat encoder video)
   if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
   const ctx = canvas.getContext('2d', { willReadFrequently: scale < 1 });
   ctx.save();
-  ctx.setTransform(w / PRINT_W, 0, 0, h / PRINT_H, 0, 0);
+  ctx.setTransform(w / BW, 0, 0, h / PRINT_H, 0, 0);
   RENDERERS[tpl.layout](ctx, tpl, photos, opt);
   ctx.restore();
   return canvas;
