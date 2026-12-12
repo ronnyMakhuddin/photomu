@@ -4,7 +4,7 @@ Aplikasi kiosk photobooth: kamera langsung → pilih template → pilih filter �
 
 ## Alur
 1. **Sambutan** – "SENTUH UNTUK (MULAI)" (bisa juga tombol fisik: Enter/Spasi = tombol utama).
-2. **Pilih Template** – Heritage Bajang Ratu, Wisata Majapahit, Pesantren, Wisuda Sekolah, Photo Strip Klasik.
+2. **Pilih Template** – Heritage Bajang Ratu, Wisata Majapahit, Pesantren, Wisuda Sekolah, Photo Strip Klasik, plus 15 bingkai Skamamu (Spider-Man, Denim, Bioskop, Tiket, Y2K, dll.).
 3. **Pilih Filter** – Normal, Hitam Putih, Sepia, Vintage, Hangat, Sejuk, Drama, Pudar (pratinjau langsung di tiap tombol).
 4. **Sesi Foto** – hitung mundur 3-2-1, flash, jumlah foto sesuai template. Selama sesi direkam **video langsung** (sudah berfilter).
 5. **Pratinjau** – Ulangi Foto / Cetak & Simpan (otomatis lanjut 30 dtk).
@@ -49,7 +49,7 @@ chrome.exe --kiosk --kiosk-printing --autoplay-policy=no-user-gesture-required h
 - **Nama booth, lokasi, hitung mundur, auto-print, cermin**: `public/js/config.js`.
 - **Logo**: properti `logo` per template di `templates.js` (Pesantren = logo Yayasan, Wisuda = logo SMK; file di `public/img/`).
 - **Teks/warna template** (judul koran, nama pondok, nama sekolah, dll.): `public/js/templates.js` → array `TEMPLATES`.
-- **Template baru**: salin objek yang ada (layout `newspaper`, `arch`, `hero`, `strip`), atau pakai layout `overlay` dengan bingkai PNG 1200×1800 milik sendiri (taruh di `public/frames/`, tentukan kotak foto `rects`). Contoh ada di komentar `templates.js`.
+- **Template baru**: salin objek yang ada (layout `newspaper`, `arch`, `hero`, `strip`), atau pakai layout `overlay` dengan bingkai PNG 1200×1800 milik sendiri (taruh di `public/frames/`, tentukan kotak foto `rects`). Contoh ada di komentar `templates.js`. Bingkai yang lebarnya setengah kertas (strip 600×1800) cukup diberi `strip: true` agar dicetak 2× berdampingan; properti `p` di `rects` menentukan foto ke berapa yang dipakai.
 - **Filter baru**: tambah di `FILTERS` (string CSS filter, mis. `'grayscale(1) contrast(1.3)'`).
 - Statistik: `SELECT date(created_at), template, count(*) FROM sessions GROUP BY 1,2;`
 
