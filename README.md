@@ -49,7 +49,7 @@ chrome.exe --kiosk --kiosk-printing --autoplay-policy=no-user-gesture-required h
 - **Nama booth, lokasi, hitung mundur, auto-print, cermin**: `public/js/config.js`.
 - **Logo**: properti `logo` per template di `templates.js` (Pesantren = logo Yayasan, Wisuda = logo SMK; file di `public/img/`).
 - **Teks/warna template** (judul koran, nama pondok, nama sekolah, dll.): `public/js/templates.js` → array `TEMPLATES`.
-- **Template baru**: salin objek yang ada (layout `newspaper`, `arch`, `hero`, `strip`), atau pakai layout `overlay` dengan bingkai PNG 1200×1800 milik sendiri (taruh di `public/frames/`, tentukan kotak foto `rects`). Contoh ada di komentar `templates.js`. Bingkai yang lebarnya setengah kertas (strip 600×1800) cukup diberi `strip: true` agar dicetak 2× berdampingan; properti `p` di `rects` menentukan foto ke berapa yang dipakai.
+- **Template baru**: salin objek yang ada (layout `newspaper`, `arch`, `hero`, `strip`), atau pakai layout `overlay` dengan bingkai PNG 1200×1800 milik sendiri (taruh di `public/frames/`, tentukan kotak foto `rects`). Contoh ada di komentar `templates.js`. Bingkai strip 600×1800 diberi `strip: true`: hasilnya tetap 1 strip dan dicetak di kertas 2×6 inci (printer harus mendukung ukuran strip/potong 2 inci). Properti `p` di `rects` menentukan foto ke berapa yang dipakai.
 - **Filter baru**: tambah di `FILTERS` (string CSS filter, mis. `'grayscale(1) contrast(1.3)'`).
 - Statistik: `SELECT date(created_at), template, count(*) FROM sessions GROUP BY 1,2;`
 

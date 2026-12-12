@@ -65,7 +65,9 @@ function buildTemplateGrid() {
     card.className = 'tpl-card' + (t.id === state.tpl.id ? ' on' : '');
     const c = document.createElement('canvas'); c.width = 300; c.height = 450;
     renderTemplate(big, t, placeholderPhotos(t.slots), dateOpt);
-    c.getContext('2d').drawImage(big, 0, 0, 300, 450);
+    const cx = c.getContext('2d'), tw = big.width * 450 / big.height; // strip tampil utuh di tengah kartu
+    if (tw < 300) { cx.fillStyle = '#e9e4da'; cx.fillRect(0, 0, 300, 450); }
+    cx.drawImage(big, (300 - tw) / 2, 0, tw, 450);
     card.append(c);
     card.insertAdjacentHTML('beforeend', `<h3>${t.name}</h3><p>${t.desc}</p><span class="chip">${t.slots} FOTO</span>`);
     card.addEventListener('click', () => {
@@ -222,6 +224,13 @@ $('#btn-finish').addEventListener('click', () => { clearInterval(state.reviewTim
 //  GIF dari foto-foto sesi (bolak-balik / boomerang)
 // --------------------------------------------------------------------
 // GIF DI DALAM template: tiap frame foto-foto bergeser antar slot.
+// ukuran kertas cetak: strip 2x6 inci, lainnya 4R (4x6 inci)
+function setPrintSize(strip) {
+  let st = document.getElementById('page-size');
+  if (!st) { st = document.createElement('style'); st.id = 'page-size'; document.head.append(st); }
+  st.textContent = `@media print { @page { size: ${strip ? 2 : 4}in 6in; margin: 0; } #print-img { width: ${strip ? 2 : 4}in; } }`;
+}
+
 function makeGif(shots) {
   const c = document.createElement('canvas');
   const opt = renderOpts(), n = shots.length;
@@ -271,6 +280,7 @@ async function finish() {
   $('#qr-box').innerHTML = '<div class="spinner"></div>';
   $('#qr-note').textContent = 'Mengunggah hasil…';
   $('#print-img').src = $('#res-photo').src;
+  setPrintSize(!!state.tpl.strip);
   $('#busy').hidden = true;
   go('s-result');
   startIdle();
