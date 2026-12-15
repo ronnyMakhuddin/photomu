@@ -180,3 +180,19 @@ button { font-family: var(--sans); cursor: pointer; border: 0; background: none;
   .qr-title { font-size: 18px; }
   .qr-box { padding: 10px; }
 }
+
+/* HP (layar sempit): hasil disusun satu kolom agar QR tidak terpotong, layar bisa digulir */
+@media (max-width: 600px) {
+  #s-result { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  #s-result .marquee { display: none; }
+  .result-body { flex: none; min-height: auto; padding-bottom: 24px; align-content: start; row-gap: 20px;
+    grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto; grid-template-areas: "media" "qr"; }
+  .result-body .mega { display: none; } /* judul sudah ada di "Pindai Kode QR" */
+  .result-left, .result-right { min-width: 0; }
+  .media-box { flex: none; height: 52vh; height: min(52vh, 110vw); }
+  .tabs { gap: 8px; }
+  .tabs button { flex: 1; min-width: 0; padding: 8px 0; }
+  .qr-box { width: 240px; width: min(70vw, 280px); height: auto; padding: 14px; }
+  .qr-note { max-width: 100%; }
+  .result-right .btn-navy { width: 100%; }
+}
