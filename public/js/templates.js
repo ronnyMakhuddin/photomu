@@ -99,6 +99,9 @@ export const TEMPLATES = [
     palette: { bg: '#FFFFFF', ink: '#1B2440', accent: '#B23A3A' },
     title: 'Photobooth',
   },
+  // --- Bingkai Reuni per Bani (dibuat oleh tools/bani/make_frame.py) ---
+  { id: 'bani-ummahatun', name: 'Bani Hj. Ummahatun', desc: 'Reuni Bani KH. Hisyam Basri, 3 foto', layout: 'overlay', slots: 3, defaultFilter: 'normal',
+    overlay: '/frames/bani-ummahatun.webp', rects: [{x:60,y:852,w:1080,h:460}, {x:60,y:1332,w:530,h:330}, {x:610,y:1332,w:530,h:330}] },
   // --- Bingkai Skamamu (gambar di public/frames/, kotak foto `rects`; `strip: true` = hasil 1 strip 600x1800 (2x6 inci)) ---
   { id: 'sk-spiderman', name: 'Spider-Man', desc: 'Merah ala Marvel, 1 strip', layout: 'overlay', slots: 3, defaultFilter: 'normal', strip: true,
     overlay: '/frames/sk-spiderman.webp', rects: [{x:55,y:228,w:489,h:279}, {x:52,y:654,w:492,h:279}, {x:52,y:1076,w:492,h:285}] },
